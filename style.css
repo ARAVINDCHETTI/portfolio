@@ -1,0 +1,151 @@
+body{
+    background:black;
+    color:white;
+
+}
+#header{
+    width:100%;
+    height:100vh;
+    background-image:url(images/backgroundimg.png);
+    background-size:cover;
+    background-position:center;
+
+}
+.container{
+    padding:10px;
+}
+nav{
+    display:flex;
+    align-items:space-between;
+    justify-content:space-between;
+    flex-wrap: wrap;
+}
+nav ul li{
+    display:inline-block;
+    margin:10px 20px;
+    color:black;
+    
+    
+}
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    
+    position: relative; /* to draw a line under home about etc */
+    
+
+}
+/* to draw a line under home about etc */
+nav ul li a::after{
+
+    content:"" ;
+    width:0;
+    height:3px;
+    background:red;
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    transition: 0.4s;/* effct line drawn left to rigth on hover */
+
+   
+}
+nav ul li a:hover::after{
+    width:100%;
+}
+.headerText{
+    margin-top: 90px;
+    margin-left: 90px;
+    font-size:20px;
+    
+}
+#nameColor{
+    color:coral;
+}
+.headerText p h1 span{
+    color:rgb(167, 136, 136);
+    background-color: antiquewhite;
+}
+/* about  */
+.row{
+
+    display: flex;
+    justify-content:space-between;
+
+
+}
+.about1{
+    flex-basis: 30%;
+    
+    
+}
+.about1 img{
+    padding-left: 30px;
+    width: 80%;
+    border-radius:15px;
+}
+.about2{
+    flex-basis: 80%;
+    border: 5px;
+    border-color: red;
+    margin-left: 50px;;
+   
+
+}
+.about2 h1{
+    font-size:60px;
+    font-weight:600;
+    color:white;
+
+}
+
+.about-tabs{
+    display:flex;
+    
+}
+.about-tabs p{
+    margin-left:20px;
+    cursor: pointer;
+    position:relative
+}
+
+.tab-links::after{
+    content:'';
+    width:0;
+    height:3px;
+    background:#ff004f;
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    transition: 0.3s;
+
+}
+
+.tab-links.activelink::after {
+    width: 100%;
+}
+
+
+#about  ul li span{
+    color:#ff004f;
+    font-size:15px;
+}
+.tab-content{
+    display:none;
+}
+.activetab{
+    display: block;
+}
+.content-span{
+    color:#ff004f;
+    font-size: 15px;
+}
+.tab-content ul li{
+    font-size: 20px;
+}
+#project{
+    font-size: 20px;
+}
+.size_15{
+    font-size:20px;
+}

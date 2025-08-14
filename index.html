@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    </head>
+    <title>Portpolio</title>
+    <link rel="stylesheet" href="style.css">
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img scr="">
+                <ul>
+                    <li> <a href="#">home</a></li>
+                      <li> <a href="#">About</a></li>
+                        <li> <a href="#">portfolio</a></li>
+                          <li> <a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="headerText">
+                <p>
+                <h1>hi I'm <span id="nameColor">Aravind</span></h1>Ready to get hired</p>
+            </div>
+        </div>
+         
+
+    </div>
+<div id ="about">
+    <div classs=container>
+           <div class="row">
+       <div class="about1">
+        <img src="images/user.png">
+        <p>this is about section</p>
+           </div>
+
+         <div class="about2">
+        <img scr="">
+        <h1 >About me</h1>
+        <div class=about-tabs>
+            <p class="tab-links activelink" onclick="opentab('skills')">Skills</p>
+            <p class="tab-links " onclick="opentab('project')">projects</p>
+            <p  class="tab-links " onclick="opentab('clglife')">My Education</p>
+            
+        </div>
+        <!-- for skills -->
+        <div class="tab-content activetab " id="skills">
+            <ul>
+                
+                <li><span class="content-span">Web devolper</span><br>Devoloping real time web applications</li>
+                <li><span class="content-span">IOT</span><br>desiging smart device </li>
+                <li><span class="content-span">EV</span><br>desiging  </li>
+            </ul>
+        </div>
+         <div class="tab-content  " id="project">
+            <ul>
+                <li><span class="content-titel">Stayhear | Node.js, Express, MongoDB, EJS</span><br>D	Developing a full-stack rental platform where users can register, list properties, and book stays. Focused on building 
+                    clean UI and backend APIs to handle authentication and CRUD operations.</li>
+                <br>
+                <li ><span>Transmistion Line Fault Deceaction System </span><br><p class="size_15 ">Developed an automated system that leverages IoT sensors and machine learning algorithms to monitor transmission lines in real time, swiftly detect faults, and accurately pinpoint fault locations.
+This innovation minimizes downtime and enhances the efficiency and reliability of power distribution networks. </p>
+
+ </li>
+                
+            </ul>
+        </div>
+        <div class="tab-content" id="clglife">
+    <ul>
+        <li>
+            <span>SR University</span><br>
+            B.Tech in Electrical and Electronics Engineering (2022 – 2026), CGPA: 9.4
+        </li>
+        <li>
+            <span>Government Polytechnic</span><br>
+            Diploma in Electrical and Electronics (2020 – 2023), CGPA: 9.4
+        </li>
+        <li>
+            <span>Vidyodaya High School</span><br>
+            Secondary School Certificate (2020), CGPA: 9.5
+                </li>
+    </ul>
+</div>
+
+        <!-- for projects -->
+          </div>
+    </div>
+</div>
+</div>
+<!-- serive -->
+ <div id="service" >
+    <div id="container">
+        <h3>Services</h3>
+        <div class="serviceList">
+            
+        </div>
+    </div>
+ </div>
+<script>
+    let tablinks=document.getElementsByClassName("tab-links");
+   let tabcontents = document.getElementsByClassName("tab-content");
+
+    function opentab(tabname){
+    for(let tablink of tablinks){
+      tablink.classList.remove("activelink");
+    }
+     for(let tabcontent of tabcontents){
+      tabcontent.classList.remove("activetab");
+    }
+     // Highlight clicked tab
+    event.currentTarget.classList.add("activelink");
+    // Show the matching content
+    document.getElementById(tabname).classList.add("activetab");
+}
+
+</script>
+
+</body>
